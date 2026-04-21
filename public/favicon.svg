@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MindFit favicon">
+  <defs>
+    <linearGradient id="mindfitBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="mindfitBrain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#mindfitBg)" />
+  <path
+    d="M27.8 15.5c-5.7 0-10.3 4.6-10.3 10.3 0 2 .5 3.8 1.5 5.4-2.2 1.9-3.6 4.8-3.6 8 0 5.8 4.7 10.5 10.5 10.5 1.8 0 3.6-.5 5.1-1.3l1.2-8.3c-2.8-1.6-4.7-4.6-4.7-8.1 0-1.8.5-3.4 1.3-4.9-.7-1.2-1-2.5-1-3.9 0-2.9 1.4-5.5 3.7-7.2-1.1-.3-2.3-.5-3.7-.5Z"
+    fill="url(#mindfitBrain)"
+  />
+  <path
+    d="M38.6 15.5c-1.3 0-2.6.2-3.7.5 2.2 1.7 3.7 4.3 3.7 7.2 0 1.4-.4 2.8-1 3.9.8 1.5 1.3 3.1 1.3 4.9 0 3.5-1.9 6.5-4.7 8.1l1.2 8.3c1.5.8 3.3 1.3 5.1 1.3 5.8 0 10.5-4.7 10.5-10.5 0-3.2-1.4-6.1-3.6-8 1-1.6 1.5-3.4 1.5-5.4 0-5.7-4.6-10.3-10.3-10.3Z"
+    fill="url(#mindfitBrain)"
+  />
+  <circle cx="32" cy="32" r="4.8" fill="#0f172a" fill-opacity=".18" />
+  <path
+    d="M32 24.5v15M24.5 32h15"
+    stroke="#0f172a"
+    stroke-opacity=".28"
+    stroke-linecap="round"
+    stroke-width="2.5"
+  />
+</svg>
